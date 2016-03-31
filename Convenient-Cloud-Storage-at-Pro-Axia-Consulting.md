@@ -1,4 +1,4 @@
-**[o more convenient cloud storage](http://www.icefilmstube.com/blog/5830/convenient-cloud-storage-at-pro-axia-consulting.html)**
+**[To more convenient cloud storage](http://www.icefilmstube.com/blog/5830/convenient-cloud-storage-at-pro-axia-consulting.html)**
 
 Cloud Storage Light is a cloud-based storage application. Management access rights needed to use in the enterprise, full-text search function, history function, of course, have no useful function to the other cloud storage are available.
 
